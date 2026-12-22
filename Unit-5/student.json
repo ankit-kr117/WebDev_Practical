@@ -1,0 +1,12 @@
+{
+    "name": "Ankit Kumar Sinha",
+    "rollNumber": "RU-26-00357",
+    "about": "I am a first year Computer Science and Engineering student. I like programming and I am learning web development.",
+    "education": [
+        "B.Tech (CSE), Rungta International Skills University, Bhilai - Pursuing",
+        "Class 12th (Higher Secondary)",
+        "Class 10th (Secondary)"
+    ],
+    "skills": ["HTML", "CSS", "JavaScript (Basics)", "Python"],
+    "email": "yourname@example.com"
+}

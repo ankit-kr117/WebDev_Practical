@@ -1,0 +1,60 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #eef3f7;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+}
+
+/* Flexbox layout: photo on left, details on right */
+.card {
+    display: flex;
+    align-items: center;
+    max-width: 550px;
+    margin: 20px auto;            /* space outside the card */
+    padding: 20px;                /* space inside the card */
+    border: 2px solid #336699;    /* border of the card */
+    border-radius: 8px;
+    background-color: white;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    margin-right: 20px;
+    border: 1px solid #999;
+}
+
+.details h2 {
+    margin-top: 0;
+    color: #336699;
+}
+
+.details p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Hover effect */
+.card:hover {
+    background-color: #f7fbff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Media query for small screens */
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}

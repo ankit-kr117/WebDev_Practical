@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.calculator {
+    max-width: 320px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #bbb;
+    text-align: center;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    width: 45%;
+    padding: 8px;
+    margin: 4px;
+    cursor: pointer;
+}
